@@ -84,4 +84,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn joblib
 
 **Maneakeberewu Tariku**, Department of Computer Science, Infolink University
 
-Developed as an Artificial Intelligence mini group project. Course instructor: Ms. Mekiya Desalew.
+Developed as an Artificial Intelligence mini project. 
